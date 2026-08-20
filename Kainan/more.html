@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+  <title>More</title>
+</head>
+<body>
+    <style>
+        h1 {
+            padding: 30px;
+            color: #8B4513;
+            font-family: "Times New Roman", Times, serif;
+            text-align: center;
+        }
+
+        .gallery-images {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .gallery-item {
+            position: relative;
+            width: 250px;
+            height: 350px;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .gallery-sub {
+            width: 100%;
+            height: 100%;
+            transition: 0.5s ease;
+        }
+
+        .gallery-item:hover .gallery-sub {
+            opacity: 0.6;
+            transform: scale(1.1);
+        }
+
+        .overlay {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: black;
+            font-size: 20px;
+            opacity: 0;
+            transition: 0.5s ease;
+        }
+
+        .gallery-item:hover .overlay {
+            opacity: 1;
+        }
+
+        .about-us {
+            background-color: #272521;
+            color: #fff;
+            padding: 20px;
+            margin: 20px auto;
+            width: 80%;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .about-us h2 {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        .about-us p {
+            font-size: 1em;
+            line-height: 1.5;
+        }
+    </style>
+  <div class="container">
+    <div class="nav">
+      <div class="head"><p style="margin: 0; font-size: 30px; padding: 5px;">EL KAINAN</p></div>
+      <div class="bar">
+        <ul>
+          <li><a href="index.html">HOME</a></li>
+          <li><a href="menu.html" target="_parent">MENU</a></li>
+          <li><a href="reservation.html" target="_parent">RESERVATION</a></li>
+          <li><a href="contact.html" target="_parent">CONTACT</a></li>
+          <li><a href="more.html" target="_parent">MORE</a></li>
+        </ul>
+        <ul>
+          <li><a href="#" class="fa-brands fa-facebook"></a></li>
+          <li><a href="#" class="fa-brands fa-instagram"></a></li>
+          <li><a href="#" class="fa-brands fa-tiktok"></a></li>
+          <li><a href="#" class="fa-brands fa-x-twitter"></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <h1>MORE</h1>
+
+  <div class="gallery-images">
+    <a href="article.html" class="gallery-item" target="_parent">
+      <img class="gallery-sub" src="https://scontent.xx.fbcdn.net/v/t1.15752-9/441877886_1188571769239384_6296987869990791801_n.jpg?stp=dst-jpg_p320x320&_nc_cat=105&ccb=1-7&_nc_sid=5f2048&_nc_eui2=AeHw2pZi8ztuJU-udivNk5upt7YeEKpMn-a3th4Qqkyf5i9DGRqP6Zeo-la7n9qofeOEQXboGNdQcUpcxoYAbfUt&_nc_ohc=fIvu_hsNvRQQ7kNvgGqUTPo&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&cb_e2o_trans=t&oh=03_Q7cD1QGNTbn_DXPcnqBbj87iX2haSlTCBW8Q6jAepCqVjXL1QQ&oe=666A45AD" alt="Article">
+      <div class="overlay">Article</div>
+    </a>
+    <a href="event.html" class="gallery-item" target="_parent">
+      <img class="gallery-sub" src="https://scontent.xx.fbcdn.net/v/t1.15752-9/441639717_763503845866657_2936998033531404278_n.jpg?stp=dst-jpg_s417x417&_nc_cat=101&ccb=1-7&_nc_sid=5f2048&_nc_eui2=AeHaozuiqRlfpDbAmTuYLHB2Ggd-f40gvKIaB35_jSC8op7s9uT24YOlJ9zIA7YSl8yCs_rMzMJMI7Tv7qFpd6SR&_nc_ohc=mTf7908wn2MQ7kNvgFW1MEs&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&cb_e2o_trans=t&oh=03_Q7cD1QEyOm_j6wFPIzxip1FzTx_sWVhKsmaJAe9TOnR-uCJp7A&oe=666A640C" alt="Events">
+      <div class="overlay">Events</div>
+    </a>
+    <a href="history.html" class="gallery-item" target="_parent">
+      <img class="gallery-sub" src="https://scontent.xx.fbcdn.net/v/t1.15752-9/438267728_6871454682956512_4096653866332020223_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=5f2048&_nc_eui2=AeFpYHVJb3r82I5js5-7BPMhIh4ApgM3L-UiHgCmAzcv5ew5AukFMIvROAoIlU2QAl4nkFt74zv8gIPktHnlT2AQ&_nc_ohc=MsU5O6zw-fIQ7kNvgGJTX_G&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&cb_e2o_trans=t&oh=03_Q7cD1QF6Pe53pXg6145dCo9IgkLuTEX4HEv4tqkz8UCRJXjUqg&oe=666A7554" alt="History">
+      <div class="overlay">History</div>
+    </a>
+    <a href="team.html" class="gallery-item" target="_parent">
+      <img class="gallery-sub" src="https://upload.wikimedia.org/wikipedia/commons/e/e4/Boodle_Fight_%28Baler%2C_Aurora%29.jpg" alt="Boodle Fight">
+      <div class="overlay">Team</div>
+    </a>
+  </div>
+     <section class="about-us">
+    <h2>About Us</h2>
+    <p>Welcome to EL KAINAN! We are passionate about bringing you the finest culinary experiences. Our restaurant is known for its vibrant atmosphere, exquisite dishes, and exceptional service. Whether you're here for a casual meal or a special occasion, we strive to make every visit memorable.</p>
+    <p>At EL KAINAN, we believe in using fresh, high-quality ingredients to create dishes that not only taste great but also nourish your body. Our menu features a diverse range of dishes inspired by different cuisines, ensuring there's something for everyone.</p>
+    <p>Thank you for choosing EL KAINAN. We look forward to serving you!</p>
+  </section>
+
+</body>
+</html>

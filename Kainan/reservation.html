@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel = 'stylesheet' href = 'styles.css'>
+        <title>Reservation Form</title>
+    </head>
+<body>
+
+    <style>
+        .banner{
+            min-height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("https://images.summitmedia-digital.com/spotph/images/2022/11/28/filo-1669601381.jpg") center/cover no-repeat;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+            padding-bottom: 20px;
+        }
+
+        .card-container{
+            display: grid;
+            grid-template-columns: 500px 500px;
+        }
+        .card-img{
+            background: url("https://images.summitmedia-digital.com/spotph/images/2022/11/28/filo-1669601381.jpg") center/cover no-repeat;
+        }
+        .banner h1{
+            padding-bottom: 40px;
+            margin-bottom: 20px;
+            padding: 30px;
+        
+        }
+        .card-content{
+            background: #fff;
+            height: 430px;
+        }
+        .card-content h3{
+            text-align: center;
+            color: #000;
+            padding: 25px 0 10px 0;
+            font-size: 26px;
+            font-weight: 500;
+        }
+        .form-row{
+            display: flex;
+            width: 90%;
+            margin: 0 auto;
+        }
+        form select, form input{
+            display: block;
+            width: 100%;
+            margin: 15px 12px;
+            padding: 5px;
+            font-size: 15px;
+            font-family: 'Poppins', sans-serif;
+            outline: none;
+            border: none;
+            border-bottom: 1px solid #eee;
+            font-weight: 300;
+            color: #000;
+        }
+
+        form input[type = submit]{
+            color: #fff;
+            background: #f2745f;
+            padding: 12px 0;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        form input[type = submit]:hover{
+            opacity: 0.9;
+        }
+
+        form input[type = button]{
+            color: black;
+            background: #e7e7e7;
+            padding: 12px 0;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        form input[type = button]:hover{
+            opacity: 0.9;
+        }
+
+        @media(max-width: 992px){
+            .card-container{
+                grid-template-columns: 100%;
+                width: 100vw;
+            }
+            .card-img{
+                height: 330px;
+            }
+        }
+
+
+
+    </style>
+        <div class ="container">
+        <div class="nav">
+            <div class="head"><p style="margin: 5px; padding: 0; margin: 0; font-size: 30px; padding: 5px;">PANLASANG PINAY</p></div>
+            <div class="bar">
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="menu.html" target="_parent">MENU</a></li>
+                    <li><a href="reservation.html" target="_parent">RESERVATION</a></li>
+                    <li><a href="contact.html" target="_parent">CONTACT</a></li>
+                    <li><a href="more.html" target="_parent">MORE</a></li>
+                </ul>
+                <ul>
+                    <li><a href="#" class="fa-brands fa-facebook"></a></li>
+                    <li><a href="#" class="fa-brands fa-instagram"></a></li>
+                    <li><a href="#" class="fa-brands fa-tiktok"></a></li>
+                    <li><a href="#" class="fa-brands fa-x-twitter"></a></li>
+                    
+                </ul>
+            </div>
+            
+            </div>
+            
+        </div>
+               
+        <section class = "banner">
+            <h1>BOOK YOUR TABLE NOW</h1>
+            <div class = "card-container">
+                <div class = "card-img">
+                    <img scr="https://www.tastingtable.com/img/gallery/14-popular-filipino-foods-you-have-to-try-at-least-once/l-intro-1683732411.jpg">
+                </div>
+
+                <div class = "card-content">
+                    <h3 style="font-family: 'Poppins', sans-serif;">Reservation</h3>
+                    <form action="https://codepen.io/KATHLEEN-BELTRAN/pen/YzbyqeE" method="get" target="_parent">
+                        <div class = "form-row">
+                            <input type="date" id="date" name="date" required>
+                            <select name = "hours">
+                                <option value = "hour-select">Select Hour</option>
+                                <option value = "10">12: 00 PM</option>
+                                <option value = "10">12: 30 PM</option>
+                                <option value = "10">1: 00 PM</option>
+                                <option value = "10">1: 30 PM</option>
+                                <option value = "10">2: 00 PM</option>
+                                <option value = "10">2: 30 PM</option>
+                                <option value = "10">3: 00 PM</option>
+                                <option value = "10">3: 30 PM</option>
+                                <option value = "10">4: 00 PM</option>
+                                <option value = "10">4: 30 PM</option>
+                                <option value = "10">5: 00 PM</option>
+                                <option value = "10">5: 30 PM</option>
+                                <option value = "10">6: 00 PM</option>
+                                <option value = "10">6: 30 PM</option>
+                                <option value = "10">7: 00 PM</option>
+                                <option value = "10">7: 30 PM</option>
+                                <option value = "10">8: 00 PM</option>
+                                <option value = "10">8: 30 PM</option>
+                                <option value = "10">9: 00 PM</option>
+                                <option value = "10">9: 30 PM</option>
+                                <option value = "10">10: 00 PM</option>
+                                <option value = "10">10: 30 PM</option>
+                            </select>
+                        </div>
+
+                        <div class = "form-row">
+                            <input type = "text" placeholder="Full Name" required>
+                            <input type = "text" placeholder="Phone Number" required>
+                        </div>
+
+                        <div class = "form-row">
+                            <input type = "email" placeholder="Email" required>
+                            <input type = "number" placeholder="How Many Persons?" min = "1" required>
+                        </div>
+                      
+                       <div class = "form-row">
+                          <input type = "text" placeholder ="Occation(optional)">
+                          <input type = "text" placeholder ="Request(optional)">
+                          
+                      </div>
+                      <div class= "form-row"><a href="thankyou.html">
+                        <input type = "submit" value = "BOOK TABLE"></a>
+                        <input type="button" class="cancel-button" id="cancelButton" value="CANCEL" >
+                      </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+        
+    </body>
+</html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <title>Home Page</title>
+</head>
+<body>
+    <style>
+    
+    .nav a {
+        text-decoration: none;
+        color: white;
+    }
+
+
+    .nav a:hover {
+        color: lightgray;
+    }
+
+    
+    .nav a:visited {
+        color: white; 
+    }
+
+    .fa-bell{
+        margin-left: 30px;
+    }
+
+
+    /* menu*/
+    .hold {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        flex-wrap: wrap;
+        padding: 20px; 
+    }
+
+    .bring {
+        text-align: center;
+        padding: 20px;
+        flex: 1;
+        max-width: 350px; /* Adjusted maximum width */
+        margin: 0 auto; 
+    }
+    
+    
+
+    .bring img {
+        cursor: pointer;
+    transition: transform 0.3s ease;
+            }
+
+    .bring img:hover {
+    transform: translateY(-5px); /* Move the image 5 pixels upwards */
+        transition: transform 0.3s ease; /* Add a transition for smooth effect */
+    }
+
+    form {
+        margin-top: 20px;
+    }
+
+    input[type="email"] {
+        width: 250px;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        font-size: 16px;
+    }
+
+    button {
+        padding: 10px 20px;
+        background-color: #504A4B;
+        color: #fff;
+        border: none;
+        border-radius: 4px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+        background-color: #0056b3;
+    }
+
+    h3 {
+        color: white;
+        font-size: 30px;
+    }
+
+    h1 {
+        color: white;
+        font-size: 50px;
+    }
+
+    p{
+        color: gray;
+        font-size: 30px;
+    
+    }
+
+    .description {
+        font-size: 18px;
+        color: white;
+        margin: 0 auto; /* Center the description horizontally */
+        max-width: 80%;
+    }
+
+    .title {
+        color: white;
+        font-size: 25px;
+        margin-top: 1px; /* Add margin to separate the title from the image */
+       margin-bottom: 5px;
+    }
+
+    </style>
+ <div class ="container">
+        <div class="nav">
+            <div class="head"><p style="margin: 5px; padding: 0; margin: 0; font-size: 30px; padding: 5px; color: #8B4513">PANLASANG PINAY</p></div>
+           <div class="bar">
+                
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="menu.html" target="_parent">MENU</a></li>
+                    <li><a href="reservation.html" target="_parent">RESERVATION</a></li>
+                    <li><a href="contact.html" target="_parent">CONTACT</a></li>
+                    <li><a href="more.html" target="_parent">MORE</a></li>
+                </ul>
+                <ul>
+                    <ul>
+                        <li><a href="#" class="fa-brands fa-facebook"></a></li>
+                        <li><a href="#" class="fa-brands fa-instagram"></a></li>
+                        <li><a href="#" class="fa-brands fa-tiktok"></a></li>
+                        <li><a href="#" class="fa-brands fa-x-twitter"></a></li>
+                        
+                    </ul>
+                </ul>
+            </div>
+        </div>
+<br>
+        <h1>Full Course Meal</h1>
+   <div class="hold">
+    <div class="bring">
+        <a href="appetizer.html" target= "_parent"">
+            <img src="shrimp.webp" alt="Appetizer" width="350" height="350">
+        </a>
+        <p class="title">APPETIZER</p>
+        <p class="description">Start your meal with a burst of flavors from our Filipino appetizers.</p>
+    </div>
+
+    <div class="bring">
+        <a href="main-course.html" target= "_parent">
+            <img src="adobo.webp" alt="Main Course" width="350" height="350">
+        </a>
+        <p class="title">MAIN DISH</p>
+        <p class="description">Experience the heart of Filipino cuisine with our main dishes.</p>
+    </div>
+
+    <div class="bring">
+    <a href="dessert.html" target= "_parent">
+        <img src="dessert.webp" alt="Desserts & Drinks" width="350" height="350">  
+        </a>
+        <p class="title">DESSERTS & DRINKS</p>
+        <p class="description">Indulge your sweet tooth with our Filipino desserts and refreshing drinks.</p>
+    </div>
+  </div>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+    const form = document.getElementById('subscription-form');
+    const emailInput = document.getElementById('email-input');
+    const confirmationMessage = document.getElementById('confirmation-message');
+
+    form.addEventListener('submit', (e) => {
+        e.preventDefault(); // Prevent form submission
+
+        const email = emailInput.value.trim();
+
+        if (email !== '') {
+            // Simulate subscription process (e.g., send data to server)
+            // For demonstration purposes, just show a confirmation message
+            confirmationMessage.textContent = 'Subscribe now! Thanks for submitting!';
+            emailInput.value = ''; // Clear input field
+        }
+    });
+});
+  </script>
+</body>
+</html>   

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <title>Appetizer</title>
+</head>
+<body>
+    <style>
+        .h1 {
+            text-align: center;
+            color: white;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-gap: 10px;
+        }
+
+        .grid-item {
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+            width: 100%; /* Set grid item width to 100% */
+            height: 0;
+            padding-bottom: 100%; /* Maintain aspect ratio (square) */
+        }
+
+        .grid-item img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        
+        .grid-item:hover img {
+            transform: scale(1.1)
+        }
+
+        .text {
+            position: absolute;
+            bottom: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 5px;
+            box-sizing: border-box;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .grid-item:hover .text {
+            opacity: 1;
+        }
+
+    </style>
+ <div class ="container">
+        <div class="nav">
+            <div class="head"><p style="margin: 5px; padding: 0; margin: 0; font-size: 30px; padding: 5px; ">PANLASANG PINAY</p></div>
+           <div class="bar">
+                
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="menu.html" target="_parent">MENU</a></li>
+                    <li><a href="reservation.html" target="_parent">RESERVATION</a></li>
+                    <li><a href="contact.html" target="_parent">CONTACT</a></li>
+                    <li><a href="more.html" target="_parent">MORE</a></li>
+                </ul>
+                <ul>
+                    <li><a href="#" class="fa fa-facebook"></a></li>
+                    <li><a href="#" class="fa fa-instagram"></a></li>
+                    <li><a href="#" class="fa fa-youtube-play"></a></li>
+                    <li><a href="#" class="fa fa-twitter"></a></li>
+                </ul>
+            </div>
+        </div>
+    <title>appetizer</title>
+    
+</head>
+<body>
+   <h1 style="color:WHITE"> APPETIZER </h1>
+   <div class="grid-container">
+    
+    <div class="grid-item"><img src="https://www.eatingwell.com/thmb/VZOpYLlkdhow-YKvWLTlotmVRjY=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/loaded-smashed-brussels-sprouts-4f5ab837d61d40c8a5bf27a398ca29eb.jpg" alt="Photo 1"><div class="text">Smashed Brussels Sprouts</div></div>
+    <div class="grid-item"><img src="https://cdn.apartmenttherapy.info/image/upload/f_auto,q_auto:eco,c_fill,g_center,w_730,h_913/k%2FPhoto%2FRecipes%2F2020-09-How-to-make-the-best-baked-potato-skins%2Fht-loaded-potato-skins-step-12b" alt="Photo 2"><div class="text">Potato Skin</div></div>
+    <div class="grid-item"><img src="https://kalynskitchen.com/wp-content/uploads/2016/01/1-text-550-cucumber-guacamole-bites-kalynskitchen.jpg" alt="Photo 3"><div class="text">Cucumber Guacamole Bites</div></div>
+    <div class="grid-item"><img src="https://www.allrecipes.com/thmb/ehrPG-TUCgZm1Q2B854t0VZYcbI=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/2998578-c1e29aa4eda84dd5b0d09476be4456e2.jpg" alt="Photo 4"><div class="text">King Crab</div></div>
+    <div class="grid-item"><img src="https://www.thespruceeats.com/thmb/J_U7tE2Sw-1Mhg3Dg4l9Wde4kIs=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/devils-on-horseback-478714-hero-01-799b6f22a95b4c1a881bc96ea47bbd22.jpg" alt="Photo 5"><div class="text">Bacon Cheese</div></div>
+    <div class="grid-item"><img src="https://www.willcookforsmiles.com/wp-content/uploads/2021/07/Calamari-6.jpg" alt="Photo 6"><div class="text">Calamares</div></div>
+    <div class="grid-item"><img src="https://www.sipandfeast.com/wp-content/uploads/2021/11/calamari-salad-recipe-4.jpg" alt="Photo 7"><div class="text">Clamari Salad</div></div>
+    <div class="grid-item"><img src="https://hips.hearstapps.com/delish/assets/18/09/1519935673-delish-cheese-ball-bites.jpg" alt="Photo 8"><div class="text">Delish Cheese Ball Bites</div></div>
+    <div class="grid-item"><img src="https://www.allrecipes.com/thmb/RwK62o5APvoMIbH25qZzv4T7_cg=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/27193best-zucchini-appetizerTammyLynn4x3-3627acb6461942aa808e163b27889747.jpg" alt="Photo 9"><div class="text">Pineapple Bread</div></div>
+    <div class="grid-item"><img src="https://www.kawalingpinoy.com/wp-content/uploads/2020/05/crispy-cheese-sticks-4-680x400.jpg" alt="Photo 10"><div class="text">Crispy Cheese Stick</div></div>
+    <div class="grid-item"><img src="https://hips.hearstapps.com/hmg-prod/images/untitled-1-1568219885.png?crop=1.00xw:1.00xh;0,0&resize=640:*" alt="Photo 11"><div class="text">Vegetarian Wonton Bites</div></div>
+    <div class="grid-item"><img src="https://hips.hearstapps.com/hmg-prod/images/crab-cake-bites-vertical-6557b79ceacf0.jpg" alt="Photo 12"><div class="text">Crab Cake Bites</div></div>
+    <div class="grid-item"><img src="https://philippinesfoodrecipes.files.wordpress.com/2018/04/rellenong-hipon1.jpg" alt="Photo 13"><div class="text">Rellenong Hipon</div></div>
+    <div class="grid-item"><img src="https://lh3.googleusercontent.com/EAO5mzF6B5L18BGLBXYT6hAlEGE2h3c1NGgzEMDI1HdXDcBgO8eSwe06LUATaq6HQhbRQUJaSFAyIFQL62PhxLY=w4159-h3119-c-rj-v1-e365" alt="Photo 14"><div class="text">Lumpiang Shanghai</div></div>
+    <div class="grid-item"><img src="https://i.pinimg.com/474x/e2/ed/f7/e2edf70896aa897ca85ccb0aec6ea918.jpg" alt="Photo 15"><div class="text">Fried Siomai</div></div>
+  </div>
+</body>
+</html>

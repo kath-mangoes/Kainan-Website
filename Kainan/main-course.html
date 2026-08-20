@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    
+    <title>Home Page</title>
+</head>
+<body>
+    <style>
+        .h1 {
+            text-align: center;
+            color: white;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-gap: 10px;
+        }
+
+        .grid-item {
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+            width: 100%; /* Set grid item width to 100% */
+            height: 0;
+            padding-bottom: 100%; /* Maintain aspect ratio (square) */
+        }
+
+        .grid-item img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        
+        .grid-item:hover img {
+            transform: scale(1.1)
+        }
+
+        .text {
+            position: absolute;
+            bottom: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 5px;
+            box-sizing: border-box;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .grid-item:hover .text {
+            opacity: 1;
+        }
+        </style>
+ <div class ="container">
+        <div class="nav">
+            <div class="head"><p style="margin: 5px; padding: 0; margin: 0; font-size: 30px; padding: 5px;">PANLASANG PINAY</p></div>
+           <div class="bar">
+                
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="menu.html" target="_parent">MENU</a></li>
+                    <li><a href="reservation.html" target="_parent">RESERVATION</a></li>
+                    <li><a href="contact.html" target="_parent">CONTACT</a></li>
+                    <li><a href="more.html" target="_parent">MORE</a></li>
+                </ul>
+                <ul>
+                    <li><a href="#" class="fa fa-facebook"></a></li>
+                    <li><a href="#" class="fa fa-instagram"></a></li>
+                    <li><a href="#" class="fa fa-youtube-play"></a></li>
+                    <li><a href="#" class="fa fa-twitter"></a></li>
+                </ul>
+            </div>
+        </div>
+    <title>main course</title>
+    
+</head>
+<body>
+   <h1 style="color:WHITE"> MAIN COURSE </h1>
+   <div class="grid-container">
+    
+    <div class="grid-item"><img src="https://www.unileverfoodsolutions.com.ph/chef-inspiration/food-delivery/10-crowd-favorite-filipino-dishes/jcr:content/parsys/set1/row2/span12/columncontrol_copy/columnctrl_parsys_2/textimage_copy/image.transform/jpeg-optimized/image.1697454873707.jpg" alt="Photo 1"><div class="text">Nilagang Baka (Boiled Beef)</div></div>
+    <div class="grid-item"><img src="https://www.unileverfoodsolutions.com.ph/chef-inspiration/food-delivery/10-crowd-favorite-filipino-dishes/jcr:content/parsys/set1/row2/span12/columncontrol_copy_c_1292622576/columnctrl_parsys_2/textimage_copy/image.transform/jpeg-optimized/image.1697455717956.jpg" alt="Photo 2"><div class="text">Kare-Kare</div></div>
+    <div class="grid-item"><img src="https://dobbernationloves.com/wp-content/uploads/2021/12/pork-hamonado-17.jpeg" alt="Photo 3"><div class="text">Adobong Baboy</div></div>
+    <div class="grid-item"><img src="https://2.bp.blogspot.com/-L-IdF_NtHPo/U6svRK7JfDI/AAAAAAAAAKo/AMB9Q2zbhaU3Bj73rMk3jNatNQ_z2XILw/s1600/DSC06026.JPG" alt="Photo 4"><div class="text">Sarciadong Isda</div></div>
+    <div class="grid-item"><img src="https://thekitchencommunity.org/wp-content/uploads/2022/02/filipino-recipes1.jpg" alt="Photo 5"><div class="text">Beef Steak</div></div>
+    <div class="grid-item"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZF-n183X2NRFmqiKwMHUa3vApaA7otO-MjX3-DwMWQbF84P5H1OLG55A5Kcelxg9mK3WO2L9QjePDSppb8IeR4sX9SbcDg5wnOd3b81hT3HPyLIq6gNuFyOjPcCiWKFKU-HnfWcR3e1nd/w1200-h630-p-k-no-nu/P1290427a.JPG" alt="Photo 6"><div class="text">Chapseuy</div></div>
+    <div class="grid-item"><img src="https://i.pinimg.com/474x/85/0d/85/850d852a91dfd054ce56585ef8db4862.jpg" alt="Photo 7"><div class="text">Inihaw na Pusit</div></div>
+    <div class="grid-item"><img src="https://cookingchew.com/wp-content/uploads/2022/01/Filipino-Main-Dishes-CO1424-FE.jpg" alt="Photo 8"><div class="text">Crispy Pata</div></div>
+    <div class="grid-item"><img src="https://i.pinimg.com/736x/ef/dc/ed/efdcedecd5b1857d85038425082d6f25.jpg" alt="Photo 9"><div class="text">Bulalo</div></div>
+    <div class="grid-item"><img src="https://www.kawalingpinoy.com/wp-content/uploads/2018/12/Ilocano-igado-2.jpg" alt="Photo 10"><div class="text">Menudo</div></div>
+    <div class="grid-item"><img src="https://images.yummy.ph/yummy/uploads/2023/03/adobo-de-campesino640.jpg" alt="Photo 11"><div class="text">Adobong Sitaw na Baboy</div></div>
+    <div class="grid-item"><img src="https://worldexecutivesdigest.com/wp-content/uploads/2015/07/Sisig-Recipe.jpg" alt="Photo 12"><div class="text">Sisig</div></div>
+    <div class="grid-item"><img src="https://philippinesfoodrecipes.files.wordpress.com/2018/04/rellenong-hipon1.jpg" alt="Photo 13"><div class="text">Rellenong Hipon</div></div>
+    <div class="grid-item"><img src="https://www.eatingwell.com/thmb/YrI10pp9V6quKr98nscc_XFQ02g=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/5147351-a7e0a28fde814b40bdcc67075e933b96.jpg" alt="Photo 14"><div class="text">Adobong Manok</div></div>
+    <div class="grid-item"><img src="https://weeatatlast.com/wp-content/uploads/2023/10/ginataang-tilapia.jpg" alt="Photo 15"><div class="text">Ginataang Tilapia</div></div>
+  </div>
+</body>
+</html>

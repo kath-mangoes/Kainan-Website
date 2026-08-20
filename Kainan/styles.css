@@ -1,0 +1,73 @@
+body, html{
+    margin: 0;
+    padding: 0;
+    background-color: #C8AD7F;
+}
+
+
+.container{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    flex-wrap: wrap;
+    
+}
+
+
+
+.head{
+    background-color:#DBDBDB;
+    color: #8B4513;
+    font-size: 40px;
+    text-align: center;
+    height: 50px;
+    
+}
+
+/*.nav{
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+}*/
+
+.bar{
+    padding: 5px;
+    display: flex;
+    justify-content: space-around;
+    background-color: #8B4513;
+    color: white;
+  font-size: 18px;
+
+}
+
+.fa-brands{
+    color: white;
+    font-size: 20px;
+}
+
+
+
+.loc .fa-brands{
+    font-size: 30px;
+    color: black;
+  
+}
+
+.nav ul, .loc ul{
+    list-style-type: none;
+   padding: 0;
+    display: flex;
+}
+
+.nav li, .loc li{
+    margin-right: 20px;
+    padding: 0;
+    
+}
+
+a{
+    text-decoration: none;
+    color: #fff;
+}
+

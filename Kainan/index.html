@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <link rel = 'stylesheet' href = 'styles.css'>
+    <title>Home Page</title>
+    
+</head>
+<body>
+    <style>
+        body{
+            background-color:  #BFA760;
+        }
+
+        .container, .footer, .opening{
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+            flex-wrap: wrap;
+            position: relative;
+        }
+
+    
+    
+    img{
+        width: 100%;
+        height: 100vh;
+        object-fit: cover;
+    }
+
+
+
+    ::placeholder {
+        color: white;
+        opacity: 1;
+    }
+
+    .center{
+        text-align: center;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        color: white;
+    
+    }
+
+    .center button{
+        margin-top: 50px;
+        padding: 18px;
+        width: 200px;
+        background-color: rgba(0,0,0,.5);
+        border: 1px solid white;
+        color: white;
+        font-size: 15px;
+    }
+
+    .center button:hover{
+        background-color: rgba(130, 123, 123, 0.5);
+    }
+
+
+
+    .footer{
+       
+        background-color: #BFA760;
+        padding: 30px;
+        color: white;
+        display: flex;
+        flex-direction: row;
+        margin: 0;
+    }
+
+    .subscribe input{
+        width: 97%;
+        margin-bottom: 15px;
+        padding: 10px;
+        margin: auto;
+        outline: none;
+        border: none;
+    }
+
+
+
+    .subscribe button{
+        width: 30%;
+        padding: 10px;
+
+        margin-top: 20px;
+        background-color: #272521;
+        color: white;
+    
+    }
+
+    .btn{
+        text-align:right;
+    }
+
+    .footer h3{
+        font-size: 30px;
+        padding: 0;
+        margin: 0;
+    
+        
+    }
+
+    .footer p{
+        
+        font-size: 20px;
+        margin-bottom: 5px;
+        
+    }
+
+    .txt{
+        font-size: 20px;
+        text-align: justify;
+    }
+
+    #txtare{
+        margin-top: 20px;
+        resize: none;
+        outline: none;
+        border: none;
+        width: 97%;
+        padding: 5px;
+    }
+
+    .subscribe{
+        width: 500px;
+        margin: auto;
+    
+    }
+
+    .loc{
+        margin: auto;
+        margin-top: 50px;
+
+    }
+
+
+    .loc p, h3{
+        text-align: justify;
+    }
+
+    .btn button:hover{
+    background-color: #414a4c;
+    }
+
+
+    </style>
+    <div class ="container">
+        <div class="nav">
+            <div class="head"><p style="margin: 5px; padding: 0; margin: 0; font-size: 30px; padding: 5px;">EL KAINAN</p></div>
+            <div class="bar">
+                
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="menu.html" target="_parent">MENU</a></li>
+                    <li><a href="reservation.html" target="_parent">RESERVATION</a></li>
+                    <li><a href="contact.html" target="_parent">CONTACT</a></li>
+                    <li><a href="more.html" target="_parent">MORE</a></li>
+                </ul>
+                <ul>
+                    <li><a href="#" class="fa-brands fa-facebook"></a></li>
+                    <li><a href="#" class="fa-brands fa-instagram"></a></li>
+                    <li><a href="#" class="fa-brands fa-tiktok"></a></li>
+                    <li><a href="#" class="fa-brands fa-x-twitter"></a></li>
+                    
+                </ul>
+            </div>
+            
+            </div>
+            
+        </div>
+               
+            
+        <div class="opening">
+            
+                <img src="food.webp" alt="food">;
+            
+            <div class="center">
+                <p style="font-size: 3vw;">-FILIPINO RESTAURANT-</p>
+                <p style="font-size: 8vw; margin: 0;">EL KAINAN</p>
+                <button><a href="reservation.html" target="_parent">RESERVE A TABLE</a></button>
+            </div>
+            
+        </div>
+
+        <div class="footer">
+            <div class="loc">
+                <h3>Get in Touch</h3>
+                <p >Be updated with our latest products and offers</p>
+                <p style="width: 500px">Salcedo Village, G/F The Picasso Boutique Serviced Residences, 117, 119 L.P. Leviste Street, Makati, 1227 Metro Manila</p>
+                <p>123-456-7890</p>
+                <p>info@elkainan.com</p>
+                <ul>
+                <li><a href="#" class="fa-brands fa-facebook"></a></li>
+                    <li><a href="#" class="fa-brands fa-instagram"></a></li>
+                    <li><a href="#" class="fa-brands fa-tiktok"></a></li>
+                    <li><a href="#" class="fa-brands fa-x-twitter"></a></li>
+                </ul>
+
+            </div>
+            
+           <div class="subscribe">
+             <form>
+                <p class="txt">Name* </p>
+                <input type="text" required>
+                <p class="txt">Email Address* </p>
+                <input type="text" required>
+                <p class="txt">Message* </p>
+                <textarea name="" id="txtare"  rows="10" required></textarea>
+                
+                <div class="btn">
+                    <button type="submit"><span>Subscribe</span></button>
+                  </form>
+                </div>
+                
+            </div>
+        </div>
+
+
+    </div>
+    <script>
+        document.getElementById("cancelButton").addEventListener("click", function() {
+              if (confirm("Are you sure you want to cancel?")) {
+                alert("Reservation cancelled.");
+                
+              }
+            });
+    </script>
+</body>
+</html>

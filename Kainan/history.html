@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="styles.css">
+    
+    <title>History</title>
+</head>
+<body>
+    <style>
+
+        body{
+            margin: 0px;
+            padding: 0;
+        background-color: #D9D5CA;
+        }
+
+        .container{
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+            flex-wrap: wrap;
+        }
+
+        .head{
+            background-color:#DBDBDB;
+            color: #8B4513;
+            font-size: 30px;
+            text-align: center;
+            height: 50px;
+            
+        }
+
+        .nav{
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+        }
+
+        .bar{
+            padding: 5px;
+            display: flex;
+            justify-content: space-around;
+            background-color: #8B4513;
+            color: white;
+
+        }
+
+        .fa{
+            color: white;
+            font-size: 20px;
+        }
+
+        .nav ul{
+            list-style-type: none;
+            padding: 0; 
+            display: flex;
+        }
+
+        .nav li{
+            margin-left: 20px;
+            
+        }
+
+
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 100px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h1, h2 {
+            text-align: center;
+            margin-top: 0;
+        }
+
+        .timeline {
+            list-style: none;
+            padding: 0;
+         }
+
+        .timeline li {
+            margin-bottom: 40px;
+        }
+
+        .year {
+            font-size: 20px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .event {
+            margin-top: 10px;
+        }
+
+        .event h3 {
+            margin-top: 0;
+            font-size: 18px;
+        }
+
+        .event p {
+            margin-bottom: 10px;
+            color: #666;
+        }
+
+
+            /* Styles for navigation buttons */
+        .navigation a {
+            text-decoration: none;
+            display: inline-block;
+            padding: 8px 16px;
+        }
+
+        
+
+        .navigation {
+            display: flex; /* Use flexbox */
+            justify-content: space-between; /* Space items evenly */
+        }
+
+        .previous {
+            background-color: #8B4513;
+            color: white;
+            border-radius: 5px;
+        }
+
+        .next {
+            background-color: #8B4513;
+            color: white;
+            border-radius: 5px;
+        }
+
+    </style>
+ <div class ="container">
+        <div class="nav">
+            <div class="head"><p style="margin: 5px; padding: 0; margin: 0; font-size: 30px; padding: 5px; ">PANLASANG PINAY</p></div>
+           <div class="bar">
+                
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="menu.html" target="_parent">MENU</a></li>
+                    <li><a href="reservation.html" target="_parent">RESERVATION</a></li>
+                    <li><a href="contact.html" target="_parent">CONTACT</a></li>
+                    <li><a href="more.html" target="_parent">MORE</a></li>
+                </ul>
+                <ul>
+                    <li><a href="#" class="fa fa-facebook"></a></li>
+                    <li><a href="#" class="fa fa-instagram"></a></li>
+                    <li><a href="#" class="fa fa-youtube-play"></a></li>
+                    <li><a href="#" class="fa fa-twitter"></a></li>
+                </ul>
+            </div>
+        </div>
+   
+<div class="container">
+  <h1>PANLASANG PINAY'S History</h1>
+  
+  
+  
+  <ul class="timeline">
+    <li>
+      <span class="year">1985</span>
+      <div class="event">
+        <h3>Founding of Bahay Sining</h3>
+        <p>Bahay Sining was founded by Maria and Juan Santos in the heart of Manila. They aimed to bring authentic Filipino cuisine to locals and visitors alike.</p>
+      </div>
+    </li>
+    <li>
+      <span class="year">1990</span>
+      <div class="event">
+        <h3>Expansion</h3>
+        <p>Due to increasing demand, Bahay Sining expanded its operations, opening new branches in key cities across the Philippines.</p>
+      </div>
+    </li>
+    <li>
+      <span class="year">2005</span>
+      <div class="event">
+        <h3>Recognition</h3>
+        <p>Bahay Sining received recognition for its commitment to preserving traditional Filipino recipes and promoting Filipino culinary heritage.</p>
+      </div>
+    </li>
+    <li>
+      <span class="year">2020</span>
+      <div class="event">
+        <h3>Modernization</h3>
+        <p>Keeping up with the times, Bahay Sining underwent a modernization process, upgrading its facilities and menu while still maintaining its authenticity.</p>
+      </div>
+    </li>
+  </ul>
+
+</div>
+   <div class="navigation">
+  <a href="https://codepen.io/KATHLEEN-BELTRAN/pen/YzMmNqW" class="previous">&laquo; Previous</a>
+  <a href="https://codepen.io/JOSHELLE-BARAQUIEL/pen/Baeapbw?editors=1000" class="next">Next &raquo;</a>
+</div>
+
+</body>
+  
+</html>
